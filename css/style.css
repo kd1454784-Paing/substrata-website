@@ -141,7 +141,7 @@ hr.rule { border: 0; border-top: 1px solid var(--ash); margin: 0; }
 /* ---------- hero ---------- */
 .hero { position: relative; height: clamp(720px, calc(100vh - var(--header-h)), 940px); overflow: hidden; padding: 0 var(--margin); }
 .hero-poster {
-  position: absolute; left: 34.7%; top: 16px; width: 41.7%; aspect-ratio: 707 / 1000; max-height: calc(100% - 32px);
+  position: absolute; left: 0; right: 0; margin-inline: auto; top: 16px; width: 41.7%; aspect-ratio: 707 / 1000; max-height: calc(100% - 32px);
   object-fit: cover; z-index: 1;
 }
 .hero-word { position: absolute; z-index: 2; font-size: clamp(120px, 23vw, 330px); pointer-events: none; }
