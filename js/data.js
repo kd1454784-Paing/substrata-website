@@ -202,14 +202,6 @@ const PRODUCTS = [
     text: "We do not fear the dark. We fear what the dark reveals about us. A face trying to remember what it felt like to be alive, preserved in static.",
     short_ja: "ノイズの中に消えた顔。",
     text_ja: "私たちは闇を恐れない。闇が暴く自分自身を恐れる。生きている感覚を思い出そうとする顔が、ノイズの中に保存されている。"
-  },
-  {
-    id: "art-and-human", no: "007", name: "Art and Human (アートと人)", date: "MAY 2026", collection: "wild-frequencies",
-    stock: 50, image: "art-and-human.jpg", gallery: [],
-    short: "What makes art so special?",
-    text: "People chase “art” and “works” and fuss over them. But what is it, really? A clockwork door that asks whether art is only something beautiful to look at.",
-    short_ja: "アートはそんなに特別な存在なのか？",
-    text_ja: "人はやたらと「アート」や「作品」を求め、ちやほやする。でも、その正体ってなんだろう。視覚を満たすだけではない、頭脳プレーのアートへの扉。"
   }
 ];
 
