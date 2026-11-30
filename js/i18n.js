@@ -76,7 +76,7 @@ const JA = {
   "View all works →": "すべての作品を見る →",
   "( 03 ) — Collection 01": "( 03 ) — コレクション 01",
   "Heat &amp;<br>Bone": "熱と<br>骨",
-  "Works — Jul → Nov 2026": "作品 — 2026年7月 → 11月",
+  "Works — May → Nov 2026": "作品 — 2026年5月 → 11月",
   "Bodies pushed through x-ray, fire and plastic. The darkest run in the archive, hung in a stairwell to prove it.": "X線、炎、プラスチックを通り抜けた身体。アーカイブで最も暗いシリーズ。それを証明するために階段の吹き抜けに掛けた。",
   "Explore the collection": "コレクションを見る",
   "( 04 ) — In the wild": "( 04 ) — 街の中で",

@@ -46,9 +46,9 @@ const COLLECTIONS = [
   {
     id: "wild-frequencies",
     name: "Wild Frequencies",
-    period: "JUL → SEP 2026",
+    period: "MAY → SEP 2026",
     text_ja: "街が目覚める前に、灰の中を駆け抜ける。馬、ネオン、信号ノイズ — アーカイブで最も騒がしい章。",
-    period_ja: "2026年7月 → 9月",
+    period_ja: "2026年5月 → 9月",
     text: "Running through the ashes before the city awakens. Horses, neon and signal noise — the loudest chapter in the archive."
   }
 ];
@@ -146,6 +146,70 @@ const PRODUCTS = [
     text: "Signal noise and the wrong perspective. The newest work in the archive.",
     short_ja: "信号ノイズ、間違った視点。",
     text_ja: "信号ノイズと間違った視点。アーカイブで最も新しい作品。"
+  },
+  {
+    id: "chill-of-existence", no: "018", name: "The Chill of Existence", date: "JUL 2026", collection: "heat-and-bone",
+    stock: 50, image: "chill-of-existence.jpg", gallery: [],
+    short: "Stab the core. The pulse matches.",
+    text: "A knife laid into a living heart. Stab the core, and the pulse matches — until the silence of the void.",
+    short_ja: "核を刺せ。鼓動が重なる。",
+    text_ja: "生きた心臓に差し込まれたナイフ。核を刺せば、鼓動が重なる — 虚無の静寂まで。"
+  },
+  {
+    id: "cerebral-prison", no: "014", name: "Cerebral Prison", date: "JUL 2026", collection: "heat-and-bone",
+    stock: 50, image: "cerebral-prison.jpg", gallery: [],
+    short: "A brain wrapped in barbed wire.",
+    text: "The mind is a dangerous neighbourhood to walk alone. We build the walls, we spin the wire, and then wonder why we cannot escape our own thoughts.",
+    short_ja: "有刺鉄線に巻かれた脳。",
+    text_ja: "心はひとりで歩くには危険な街。壁を築き、鉄線を張り、そして自分の思考から逃れられないことに戸惑う。"
+  },
+  {
+    id: "afterimage", no: "011", name: "Afterimage (君の残像)", date: "JUL 2026", collection: "ghosts-in-plastic",
+    stock: 50, image: "afterimage.jpg", gallery: [],
+    short: "Walking on with the shadow of that day.",
+    text: "A child runs into a burning sky beside a figure made of light. Walking on with the shadow of that day.",
+    short_ja: "あの日の影と、歩いていく。",
+    text_ja: "燃える空へ駆けていく子どもと、光でできた人影。あの日の影と、歩いていく。"
+  },
+  {
+    id: "shadow-hunger", no: "010", name: "Shadow Hunger", date: "JUN 2026", collection: "ghosts-in-plastic",
+    stock: 50, image: "shadow-hunger.jpg", gallery: [],
+    short: "Not all monsters come from hell.",
+    text: "Every legend begins with a sacrifice. From the deepest shadows comes an ancient evil that refuses to die. When the darkness answers, run.",
+    short_ja: "すべての怪物が地獄から来るわけではない。",
+    text_ja: "すべての伝説は生贄から始まる。最も深い影から、死を拒む古の悪が現れる。闇が応えたら、走れ。"
+  },
+  {
+    id: "the-warden", no: "009", name: "The Warden", date: "JUN 2026", collection: "ghosts-in-plastic",
+    stock: 50, image: "the-warden.jpg", gallery: [],
+    short: "Bound by chains, consumed by darkness.",
+    text: "Bound by chains. Consumed by darkness. When the darkness finds you, it never lets go.",
+    short_ja: "鎖に縛られ、闇に呑まれる。",
+    text_ja: "鎖に縛られ、闇に呑まれる。闇に見つかったら、もう二度と離してはくれない。"
+  },
+  {
+    id: "cold-blooded", no: "013", name: "Cold Blooded", date: "JUL 2026", collection: "the-watchers",
+    stock: 50, image: "cold-blooded.jpg", gallery: [],
+    short: "In the shadow of the giant.",
+    text: "In the shadow of the giant, even a spark burns bright. We thought we were walking through the dark unnoticed. We didn’t realise the dark was looking back.",
+    short_ja: "巨人の影の中で。",
+    text_ja: "巨人の影の中では、小さな火花さえ明るく燃える。誰にも気づかれず闇を歩いていると思っていた。闇がこちらを見ていたとも知らずに。"
+  },
+  {
+    id: "darkest-room", no: "008", name: "The Mind Is the Darkest Room", date: "MAY 2026", collection: "wild-frequencies",
+    stock: 50, image: "darkest-room.jpg", gallery: [],
+    short: "A face lost in static.",
+    text: "We do not fear the dark. We fear what the dark reveals about us. A face trying to remember what it felt like to be alive, preserved in static.",
+    short_ja: "ノイズの中に消えた顔。",
+    text_ja: "私たちは闇を恐れない。闇が暴く自分自身を恐れる。生きている感覚を思い出そうとする顔が、ノイズの中に保存されている。"
+  },
+  {
+    id: "art-and-human", no: "007", name: "Art and Human (アートと人)", date: "MAY 2026", collection: "wild-frequencies",
+    stock: 50, image: "art-and-human.jpg", gallery: [],
+    short: "What makes art so special?",
+    text: "People chase “art” and “works” and fuss over them. But what is it, really? A clockwork door that asks whether art is only something beautiful to look at.",
+    short_ja: "アートはそんなに特別な存在なのか？",
+    text_ja: "人はやたらと「アート」や「作品」を求め、ちやほやする。でも、その正体ってなんだろう。視覚を満たすだけではない、頭脳プレーのアートへの扉。"
   }
 ];
 
