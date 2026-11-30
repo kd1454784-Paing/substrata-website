@@ -38,9 +38,9 @@ const COLLECTIONS = [
   {
     id: "the-watchers",
     name: "The Watchers",
-    period: "JUN → OCT 2026",
+    period: "JUN → NOV 2026",
     text_ja: "人間でなくなるまで拡大された目と鱗。沈黙には目がある。",
-    period_ja: "2026年6月 → 10月",
+    period_ja: "2026年6月 → 11月",
     text: "Eyes and scales, enlarged until they stop being human. Silence has eyes."
   },
   {
@@ -55,6 +55,14 @@ const COLLECTIONS = [
 
 /* stock: number of prints left out of 50. 0 = sold out (PSD stays available). */
 const PRODUCTS = [
+  {
+    id: "blade-sight", no: "026", name: "Blade Sight", date: "NOV 2026", collection: "the-watchers",
+    stock: 50, image: "blade-sight.jpg", gallery: [],
+    short: "Fourfold watch. Surveillance in steel and crimson.",
+    text: "When paranoia turns mechanical. Four eyes set in saw blades, watching every angle — heavy contrast, fractured red geometry and industrial textures.",
+    short_ja: "四重の監視。鋼と深紅の視線。",
+    text_ja: "パラノイアが機械になるとき。丸鋸にはめ込まれた四つの目が、あらゆる角度を見張る。強いコントラスト、砕けた赤の幾何学、工業的な質感。"
+  },
   {
     id: "afterburn", no: "020", name: "Afterburn", date: "NOV 2026", collection: "heat-and-bone",
     stock: 31, image: "afterburn.jpg", gallery: ["afterburn-detail.jpg", "afterburn-mono.jpg", "mock-stairs.jpg"],
