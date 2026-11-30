@@ -54,6 +54,11 @@ const JA = {
 
   /* ---- home ---- */
   "Drop N°020 — 21.11.2026": "ドロップ N°020 — 2026.11.21",
+  "Drop N°026 — 30.11.2026": "ドロップ N°026 — 2026.11.30",
+  "surveillance in steel and crimson.": "鋼と深紅の監視。",
+  "Four eyes in saw blades, watching every angle. Giclée on 308gsm cotton rag, edition of fifty, signed and numbered by hand.": "丸鋸にはめ込まれた四つの目が、あらゆる角度を見張る。308gsmコットンラグにジクレー印刷、50部限定、手書きのサインとナンバー入り。",
+  "50 of 50 remain": "残り 50 / 50",
+  "Surveillance log — subject 024<br>Recorded 03:14 — all four lenses open<br>Fourfold watch — do not look away": "監視ログ — 被験体 024<br>記録 03:14 — 四つのレンズすべて開放<br>四重の監視 — 目をそらすな",
   "A ribcage x-rayed through fire. Giclée on 308gsm cotton rag, edition of fifty, signed and numbered by hand.": "炎の中でX線にかけられた肋骨。308gsmコットンラグにジクレー印刷、50部限定、手書きのサインとナンバー入り。",
   "31 of 50 remain": "残り 31 / 50",
   "Acquire — ¥ 3,000": "購入する — ¥ 3,000",
