@@ -380,6 +380,19 @@ function initHero() {
   if (!hero) return;
   $$(".hero-word", hero).forEach(splitLetters);
   requestAnimationFrame(() => requestAnimationFrame(() => hero.classList.add("ready")));
+
+  // hero video: sound toggle (video starts muted so it can autoplay)
+  const vid = $("video.hero-poster", hero);
+  const soundBtn = $(".hero-sound", hero);
+  if (vid && soundBtn) {
+    soundBtn.addEventListener("click", () => {
+      vid.muted = !vid.muted;
+      if (!vid.muted) vid.play().catch(() => {});
+      soundBtn.setAttribute("aria-pressed", String(!vid.muted));
+      $(".hero-sound-label", soundBtn).textContent = t(vid.muted ? "Sound on" : "Sound off");
+    });
+    if (REDUCED) { vid.pause(); vid.removeAttribute("autoplay"); }
+  }
   if (REDUCED) return;
 
   const after = $(".hero-word.after", hero);

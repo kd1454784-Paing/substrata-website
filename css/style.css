@@ -142,7 +142,7 @@ hr.rule { border: 0; border-top: 1px solid var(--ash); margin: 0; }
 .hero { position: relative; height: clamp(720px, calc(100vh - var(--header-h)), 940px); overflow: hidden; padding: 0 var(--margin); }
 .hero-poster {
   position: absolute; left: 0; right: 0; margin-inline: auto; top: 16px; width: 41.7%; aspect-ratio: 707 / 1000; max-height: calc(100% - 32px);
-  object-fit: cover; z-index: 1;
+  object-fit: cover; z-index: 1; display: block;
 }
 .hero-word { position: absolute; z-index: 2; font-size: clamp(120px, 23vw, 330px); pointer-events: none; }
 .hero-word.after { left: 18px; top: 4%; color: var(--bone); mix-blend-mode: difference; }
@@ -152,6 +152,8 @@ hr.rule { border: 0; border-top: 1px solid var(--ash); margin: 0; }
 .hero-info p { margin: 12px 0 18px; font-size: 16px; line-height: 1.5; }
 .hero-ctas { position: absolute; left: var(--margin); bottom: 6%; z-index: 3; display: flex; gap: 12px; }
 .hero-ctas .btn { min-width: 270px; }
+.hero-sound { position: absolute; right: var(--margin); bottom: calc(7% + 92px); z-index: 3; background: transparent; color: var(--bone); border: 1px solid currentColor; padding: 10px 16px; font-family: var(--f-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; }
+.hero-sound:hover, .hero-sound[aria-pressed="true"] { color: var(--ember); }
 .hero-log { position: absolute; right: var(--margin); bottom: 7%; z-index: 3; text-align: right; color: var(--smoke); font-family: var(--f-mono); font-size: 11px; letter-spacing: .14em; line-height: 2; text-transform: uppercase; }
 
 /* ---------- manifesto ---------- */
@@ -682,6 +684,7 @@ body::after {
   .hero-ctas { flex-direction: column; }
   .hero-ctas .btn { min-width: 0; width: 100%; }
   .hero-log { display: none; }
+  .hero-sound { position: static; display: block; margin: 16px auto 0; }
 
   .manifesto { grid-template-columns: 1fr; gap: 24px; }
   .stats { grid-template-columns: 1fr 1fr; margin-top: 56px; }

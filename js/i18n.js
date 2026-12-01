@@ -58,6 +58,8 @@ const JA = {
   "surveillance in steel and crimson.": "鋼と深紅の監視。",
   "Four eyes in saw blades, watching every angle. Giclée on 308gsm cotton rag, edition of fifty, signed and numbered by hand.": "丸鋸にはめ込まれた四つの目が、あらゆる角度を見張る。308gsmコットンラグにジクレー印刷、50部限定、手書きのサインとナンバー入り。",
   "50 of 50 remain": "残り 50 / 50",
+  "Sound on": "サウンド オン",
+  "Sound off": "サウンド オフ",
   "Surveillance log — subject 024<br>Recorded 03:14 — all four lenses open<br>Fourfold watch — do not look away": "監視ログ — 被験体 024<br>記録 03:14 — 四つのレンズすべて開放<br>四重の監視 — 目をそらすな",
   "A ribcage x-rayed through fire. Giclée on 308gsm cotton rag, edition of fifty, signed and numbered by hand.": "炎の中でX線にかけられた肋骨。308gsmコットンラグにジクレー印刷、50部限定、手書きのサインとナンバー入り。",
   "31 of 50 remain": "残り 31 / 50",
